@@ -1,4 +1,4 @@
-# MCS101 – Modul 9: Enam Tipe Struktur Data Utama
+# DataLab – MCS101 Modul 9: Dual Theme Edition
 
 Media pembelajaran interaktif Topics in Programming, Magister Ilmu Komputer, Universitas Esa Unggul.
 
@@ -33,3 +33,13 @@ URL setelah deployment berhasil: https://dedyaryanto.github.io/mcs101-modul9-dat
 ## Referensi
 
 MCS101 Topics in Programming, Modul 9 – Enam Tipe Struktur Data Utama, Universitas Esa Unggul (2026), khususnya halaman 6–10. Tabel kompleksitas merupakan pengayaan materi.
+
+## Dual Theme Edition
+
+- Original – Neon Green: tema gelap klasik dengan hero dua kolom.
+- Futuristic Glassmorphism: aksen ungu dan cyan, pilihan Light dan Dark Mode (default: Futuristic).
+- Theme switcher tanpa reload, preferensi disimpan melalui localStorage jika tersedia.
+- Kedua tema menggunakan mesin simulasi yang sama dan mempertahankan state saat tema diganti.
+- Algorithm Inspector: pseudocode dengan penyorotan langkah, Time & Space Complexity konseptual, penjelasan langkah, dan contoh kehidupan sehari-hari.
+
+Seluruh operasi simulasi sebelumnya tetap tersedia. Font memiliki fallback lokal agar website dapat berjalan offline.
