@@ -1,4 +1,4 @@
-# DataLab – MCS101 Modul 9: Dual Theme Edition
+# DataLab – MCS101 Modul 9: Functional Audit Edition
 
 Media pembelajaran interaktif Topics in Programming, Magister Ilmu Komputer, Universitas Esa Unggul.
 
@@ -6,7 +6,7 @@ Media pembelajaran interaktif Topics in Programming, Magister Ilmu Komputer, Uni
 
 | Struktur data | Operasi |
 |---|---|
-| Array | Insert, Read, Search, Remove |
+| Array | Insert, Set / Update, Read, Search, Remove |
 | Linked List | Tambah awal/akhir, cari, hapus, traverse |
 | Stack | Push, Pop, Peek (LIFO) |
 | Queue | Enqueue, Dequeue, Peek (FIFO) |
@@ -43,3 +43,13 @@ MCS101 Topics in Programming, Modul 9 – Enam Tipe Struktur Data Utama, Univers
 - Algorithm Inspector: pseudocode dengan penyorotan langkah, Time & Space Complexity konseptual, penjelasan langkah, dan contoh kehidupan sehari-hari.
 
 Seluruh operasi simulasi sebelumnya tetap tersedia. Font memiliki fallback lokal agar website dapat berjalan offline.
+
+## Functional Audit Edition
+
+- Auto Execution default, Manual Step opsional, Pause/Resume dan pengaturan kecepatan.
+- Interruptible Animation: operasi baru membatalkan frame tertunda dan mempertahankan data yang telah diterapkan.
+- Array kapasitas 8: Set / Update mengisi slot independen; Insert menggeser elemen. Slot kosong direpresentasikan dengan null.
+- Feedback dekat tombol, validasi input, highlight operasi aktif, animasi pergeseran, dan sinkronisasi pseudocode per frame.
+- Ketiga pilihan tema dan hero looping animation tetap tersedia.
+
+Preview yang disetujui dipublikasikan tanpa perubahan tambahan pada index.html.
